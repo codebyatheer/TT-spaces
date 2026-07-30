@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TT special places</title>
+    <link rel="stylesheet" href="spaces.css">
+    <script src="spaces.js"></script>
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="#landing-section" class="nav-links">About</a>
+        <a href="#Judy-section" class="nav-links">Judy</a>
+        <a href="#Noha-section" class="nav-links">Noha</a>
+        <a href="#Layan-section" class="nav-links">Layan</a>
+        <a href="#Haya-section" class="nav-links">Haya</a>
+
+    </nav>
+    <section id="landing-section" class="sections">
+
+        <div id="colours-moving">
+
+            <div class="blocks" id="b1" style="background-color: #F1DEC4;"></div>
+            <div class="blocks" id="b2" style="background-color: #ffee8b;"></div>
+            <div class="blocks" id="b3" style="background-color: #eab6d3;"></div>
+            <div class="blocks" id="b4" style="background-color: #8cb4ff;"></div>
+            <div class="blocks" id="b5" style="background-color: #caa9dc;"></div>
+
+
+            <div id="content">
+                <h1>Welcome to TT's little spaces</h1>
+                <h3>Scroll down and take a look into their spaces!</h3>
+                <h5>Don't be shy</h5>
+            </div>
+
+        </div>
+
+
+
+    </section>
+    <section id="Judy-section" class="sections">
+
+
+        <button id="Judy-button" class="doors" onclick="showPopup('Judy-pop')"> - </button>
+        <p class="door-names">Judy</p>
+    </section>
+    <section id="Noha-section" class="sections">
+
+        <button id="Noha-button" class="doors" onclick="showPopup('Noha-pop')"> - </button>
+        <p class="door-names">Noha</p>
+    </section>
+    <section id="Layan-section" class="sections">
+
+        <button id="Layan-button" class="doors" onclick="showPopup('Layan-pop')"> - </button>
+        <p class="door-names">Layan</p>
+    </section>
+    <section id="Haya-section" class="sections">
+
+        <button id="Haya-button" class="doors" onclick="showPopup('Haya-pop')"> - </button>
+        <p class="door-names">Haya</p>
+    </section>
+
+
+
+    <!--pop ups-->
+
+    <!--Judy-->
+
+    <div id="Judy-pop" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('Judy-pop')">&times;</span>
+            <label> Welcome!</label>
+            <label>To enter you should enter the password</label>
+            <label>What was the name of the cafe where we accidentally ordered four iced lattes instead of two?</label>
+            <p>Hint: overdose</p>
+            <input type="text" id="Judy-pass" placeholder="PASSWORD">
+            <button id="Judy-check" class="check"
+                onclick="check('Judy-pass', 'room-1.jpeg', 'overdose')">Confirm</button>
+        </div>
+    </div>
+    </div>
+
+    <!--Noha-->
+
+    <div id="Noha-pop" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('Noha-pop')">&times;</span>
+            <label> Welcome!</label>
+            <label>To enter you should enter the password</label>
+           <label>Which cozy game did we stay up playing until 4 AM on a school night?</label>  
+            <p>Hint: Stardew Valley</p>
+            <input type="text" id="Noha-pass" placeholder="PASSWORD">
+            <button id="Noha-check" class="check"
+                onclick="check('Noha-pass', 'room-2.jpeg', 'Stardew Valley')">Confirm</button>
+        </div>
+    </div>
+    </div>
+
+    <!--Layan-->
+
+    <div id="Layan-pop" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('Layan-pop')">&times;</span>
+            <label> Welcome!</label>
+            <label>To enter you should enter the password</label>
+          <label>  What is the secret word we used whenever someone tried to spoil a new series? </label>
+            <p>Hint: Watermelon</p>
+            <input type="text" id="Layan-pass" placeholder="PASSWORD">
+            <button id="Judy-check" class="check"
+                onclick="check('Layan-pass', 'room-3.jpeg', 'Watermelon')">Confirm</button>
+        </div>
+    </div>
+    </div>
+
+    <!--Noha-->
+
+    <div id="Haya-pop" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('Haya-pop')">&times;</span>
+            <label> Welcome!</label>
+            <label>To enter you should enter the password</label>
+            <label>Which character made us scream the loudest during the anime season finale?</label>
+            <p>Hint: Kakashi</p>
+            <input type="text" id="Haya-pass" placeholder="PASSWORD">
+            <button id="Haya-check" class="check" onclick="check('Haya-pass', 'room-4.jpeg', 'Kakashi')">Confirm</button>
+        </div>
+    </div>
+    </div>
+
+
+
+</body>
+
+</html>
